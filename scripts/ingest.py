@@ -4,7 +4,7 @@ from langchain_community.embeddings import HuggingFaceEmbeddings
 from langchain_community.vectorstores import Chroma
 
 ALLOWED_URLS = [
-    "https://demo.kishahaldiamakeup.in/",
+    "https://demo.kishahaldiamakeup.in",
     "https://demo.kishahaldiamakeup.in/about",
     "https://demo.kishahaldiamakeup.in/affiliate-program",
 ]
