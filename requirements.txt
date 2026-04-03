@@ -1,0 +1,11 @@
+langchain
+langgraph
+langchain-groq
+langchain-chroma
+sentence-transformers
+uvicorn
+python-dotenv
+langchain-community
+langchain-huggingface
+fastapi
+beautifulsoup4
